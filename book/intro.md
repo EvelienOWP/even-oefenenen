@@ -1,5 +1,5 @@
 (intro)=
-# Welcome to the Template Book
+# Hoi hoi wat leuk om dit even te doen!
 
 _This is the first page the student will see when opening the url._
 
